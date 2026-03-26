@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|c:\\users\\54470890855\\desktop\\connectplus\\connectplus.webapi\\controllers\\contatocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|solutionrelative:controllers\\contatocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|c:\\users\\54470890855\\desktop\\connectplus\\connectplus.webapi\\dto\\contatodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|solutionrelative:dto\\contatodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|c:\\users\\54470890855\\desktop\\connectplus\\connectplus.webapi\\bdcontextconnect\\connectcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|solutionrelative:bdcontextconnect\\connectcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|c:\\users\\54470890855\\desktop\\connectplus\\connectplus.webapi\\models\\contato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|solutionrelative:models\\contato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|c:\\users\\54470890855\\desktop\\connectplus\\connectplus.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|c:\\users\\54470890855\\desktop\\connectplus\\connectplus.webapi\\repositories\\contatorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|solutionrelative:repositories\\contatorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|c:\\users\\54470890855\\desktop\\connectplus\\connectplus.webapi\\repositories\\tipocontatorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|solutionrelative:repositories\\tipocontatorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|c:\\users\\54470890855\\desktop\\connectplus\\connectplus.webapi\\controllers\\tipocontatocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|solutionrelative:controllers\\tipocontatocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|c:\\users\\54470890855\\desktop\\connectplus\\connectplus.webapi\\dto\\tipocontatodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|solutionrelative:dto\\tipocontatodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|c:\\users\\54470890855\\desktop\\connectplus\\connectplus.webapi\\interfaces\\itipocontatorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F89B34B-050D-C523-AB8D-C3E3A0F3DD4F}|ConnectPlus.WebAPI.csproj|solutionrelative:interfaces\\itipocontatorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Contato.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\Models\\Contato.cs",
+              "RelativeDocumentMoniker": "Models\\Contato.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\Models\\Contato.cs",
+              "RelativeToolTip": "Models\\Contato.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T16:28:51.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConnectContext.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\BdContextConnect\\ConnectContext.cs",
+              "RelativeDocumentMoniker": "BdContextConnect\\ConnectContext.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\BdContextConnect\\ConnectContext.cs",
+              "RelativeToolTip": "BdContextConnect\\ConnectContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T16:48:40.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ContatoController.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\Controllers\\ContatoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ContatoController.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\Controllers\\ContatoController.cs",
+              "RelativeToolTip": "Controllers\\ContatoController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAkwH8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T11:51:45.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContatoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\DTO\\ContatoDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\ContatoDTO.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\DTO\\ContatoDTO.cs",
+              "RelativeToolTip": "DTO\\ContatoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T12:04:55.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T13:01:50.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ContatoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\Repositories\\ContatoRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ContatoRepository.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\Repositories\\ContatoRepository.cs",
+              "RelativeToolTip": "Repositories\\ContatoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T11:49:58.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TipoContatoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\Repositories\\TipoContatoRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\TipoContatoRepository.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\Repositories\\TipoContatoRepository.cs",
+              "RelativeToolTip": "Repositories\\TipoContatoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T13:10:44.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TipoContatoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\DTO\\TipoContatoDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\TipoContatoDTO.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\DTO\\TipoContatoDTO.cs",
+              "RelativeToolTip": "DTO\\TipoContatoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T13:59:53.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TipoContatoController.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\Controllers\\TipoContatoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TipoContatoController.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\Controllers\\TipoContatoController.cs",
+              "RelativeToolTip": "Controllers\\TipoContatoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T14:01:05.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ITipoContatoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\Interfaces\\ITipoContatoRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ITipoContatoRepository.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\ConnectPlus\\ConnectPlus.WebAPI\\Interfaces\\ITipoContatoRepository.cs",
+              "RelativeToolTip": "Interfaces\\ITipoContatoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T13:00:49.358Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
